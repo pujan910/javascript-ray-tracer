@@ -1,5 +1,7 @@
 # JavaScript Ray Tracer
 
+📅 **Spring 2024** (class project) · tidied for GitHub in December 2026
+
 A ray tracer that draws 3D scenes in the browser, one pixel at a time, with no graphics library. It handles spheres, planes, shadows and mirror reflections.
 
 ![Ten reflective marbles on a mirrored floor](images/marbles.png)
