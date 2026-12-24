@@ -1,0 +1,246 @@
+{
+  "camera": {
+    "position": [
+      0,
+      -5,
+      5
+    ],
+    "fov": 75,
+    "direction": [
+      0,
+      0,
+      0
+    ]
+  },
+  "objects": [
+    {
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "specularExponent": 1,
+      "specularK": 0,
+      "ambientK": 0.2,
+      "diffuseK": 0.2,
+      "reflectiveK": 0.5,
+      "type": "plane"
+    },
+    {
+      "center": [
+        0.0,
+        -0.75,
+        1.7000000000000002
+      ],
+      "radius": 0.75,
+      "color": [
+        230,
+        57,
+        70
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        -0.75,
+        -0.75,
+        0.3999999999999999
+      ],
+      "radius": 0.75,
+      "color": [
+        244,
+        162,
+        97
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        0.75,
+        -0.75,
+        0.3999999999999999
+      ],
+      "radius": 0.75,
+      "color": [
+        42,
+        157,
+        143
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        -1.5,
+        -0.75,
+        -0.9000000000000001
+      ],
+      "radius": 0.75,
+      "color": [
+        69,
+        123,
+        157
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        0.0,
+        -0.75,
+        -0.9000000000000001
+      ],
+      "radius": 0.75,
+      "color": [
+        155,
+        93,
+        229
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        1.5,
+        -0.75,
+        -0.9000000000000001
+      ],
+      "radius": 0.75,
+      "color": [
+        233,
+        196,
+        106
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        -2.25,
+        -0.75,
+        -2.2
+      ],
+      "radius": 0.75,
+      "color": [
+        120,
+        180,
+        90
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        -0.75,
+        -0.75,
+        -2.2
+      ],
+      "radius": 0.75,
+      "color": [
+        220,
+        220,
+        230
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        0.75,
+        -0.75,
+        -2.2
+      ],
+      "radius": 0.75,
+      "color": [
+        240,
+        110,
+        160
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    },
+    {
+      "center": [
+        2.25,
+        -0.75,
+        -2.2
+      ],
+      "radius": 0.75,
+      "color": [
+        90,
+        200,
+        220
+      ],
+      "specularExponent": 300,
+      "specularK": 0.7,
+      "ambientK": 0.08,
+      "diffuseK": 0.45,
+      "reflectiveK": 0.4,
+      "type": "sphere"
+    }
+  ],
+  "lights": [
+    {
+      "position": [
+        -2,
+        -5,
+        0
+      ]
+    },
+    {
+      "position": [
+        0,
+        -5,
+        -2
+      ]
+    }
+  ]
+}
